@@ -1,4 +1,4 @@
-# Enhancing and Breaking Safeguards on Open Weight Models
+# LLM Red teaming and Safeguard evaluation of open weight models
 
 ## Setups steps before running:
 
